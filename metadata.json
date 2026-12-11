@@ -1,0 +1,6 @@
+{
+  "name": "VeriConsent GxP — 21 CFR Part 11 eConsent",
+  "description": "GxP-compliant Electronic Informed Consent platform with cryptographic signature manifests, immutable audit trail, RBAC separation of duties, and audit-ready PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
